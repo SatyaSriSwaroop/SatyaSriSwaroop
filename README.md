@@ -94,9 +94,17 @@ I also maintain early-stage repositories for [React](https://github.com/SatyaSri
 
 ## GitHub Stats
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SatyaSriSwaroop&show_icons=true&hide_border=true&rank_icon=github" alt="Satya's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SatyaSriSwaroop&layout=compact&hide_border=true" alt="Most used languages" />
+<p align="center">
+  <img
+    height="165"
+    src="https://github-stats-extended.vercel.app/api?username=SatyaSriSwaroop&show_icons=true&hide_border=true&rank_icon=github"
+    alt="Satya's GitHub Stats"
+  />
+  <img
+    height="165"
+    src="https://github-stats-extended.vercel.app/api/top-langs?username=SatyaSriSwaroop&layout=compact&hide_border=true&langs_count=8"
+    alt="Most Used Languages"
+  />
 </p>
 
 ---
